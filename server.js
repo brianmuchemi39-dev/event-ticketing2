@@ -2,6 +2,7 @@ import express from 'express'
 import database from './Db/data.js';
 import userRoutes from './routes/userRoutes.js'
 import eventsRoutes from './routes/eventsRoute.js'
+import ticketsRoutes from './routes/ticketsRoutes.js'
 
 
 const app = express()
@@ -10,6 +11,7 @@ app.use(express.json());
 
 app.use('/users', userRoutes);
 app.use('/events', eventsRoutes);
+app.use ('/tickets', ticketsRoutes)
 
 const PORT = 3001
 
